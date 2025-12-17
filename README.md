@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Database Structure Setup
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# rent-manager-app
+>>>>>>> 5865beac3d7a2ff36593f573a41f0b127b14dfd3
